@@ -1,0 +1,33 @@
+
+  .dis {
+    width: 400px;
+    height: 300px;
+    margin: 40px auto;
+    padding: 5px;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+    background-color: rgb(15, 15, 52);
+  }
+
+  .avatars{
+    display: flex;
+    flex-direction:row;
+    gap: 30px;
+    height: 50px;
+    width: 50px;
+  }
+
+    .avatar{
+    border-radius: 30px;
+  height: 50px;
+    width: 50px;
+  }
+
+  .chat{
+    display: flex;
+  }
+  .col{
+    margin: 0px 10px;
+    color: white;
+  }
